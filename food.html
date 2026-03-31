@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Flavors | Premium Dining</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset & Variables */
+        :root {
+            --primary-navy: #0a192f;
+            --accent-gold: #c5a059;
+            --light-gray: #f8f9fa;
+            --text-dark: #333;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--light-gray);
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(10, 25, 47, 0.7), rgba(10, 25, 47, 0.7)), 
+                        url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--white);
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            color: var(--accent-gold);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Menu Section */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            background: var(--accent-gold);
+            height: 3px;
+            width: 80px;
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Meal Cards */
+        .meal-card {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .meal-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .meal-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .meal-info {
+            padding: 20px;
+        }
+
+        .meal-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--primary-navy);
+        }
+
+        .meal-info p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-weight: 600;
+            color: blue;
+            font-size: 1.2rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-navy);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ELITE FLAVORS</h1>
+        <p>A Symphony of Taste & Tradition</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Our Signature Menu</h2>
+        
+        <div class="menu-grid">
+            <div class="meal-card">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=800" alt="Gourmet Salad" class="meal-image">
+                <div class="meal-info">
+                    <h3>Summer Harvest Bowl</h3>
+                    <p>Organic greens, quinoa, roasted sweet potatoes, and avocado with a lemon-tahini dressing.</p>
+                    <span class="price">#18.50</span>
+                </div>
+            </div>
+
+            <div class="meal-card">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7bb7445?auto=format&fit=crop&q=80&w=800" alt="Pancakes" class="meal-image">
+                <div class="meal-info">
+                    <h3>Golden Buttermilk Stack</h3>
+                    <p>Fluffy artisanal pancakes served with maple syrup, fresh berries, and whipped honey butter.</p>
+                    <span class="price">#14.00</span>
+                </div>
+            </div>
+
+            <div class="meal-card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800" alt="Grilled Steak" class="meal-image">
+                <div class="meal-info">
+                    <h3>Prime Ribeye Steak</h3>
+                    <p>Dry-aged beef grilled to perfection, served with garlic mashed potatoes and seasonal vegetables.</p>
+                    <span class="price">#42.00</span>
+                </div>
+            </div>
+
+            <div class="meal-card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=800" alt="Italian Pizza" class="meal-image">
+                <div class="meal-info">
+                    <h3>Artisan Margherita</h3>
+                    <p>Stone-baked thin crust topped with San Marzano tomatoes, fresh buffalo mozzarella, and basil.</p>
+                    <span class="price">#22.00</span>
+                </div>
+            </div>
+
+            <div class="meal-card">
+                <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=80&w=800" alt="Seafood" class="meal-image">
+                <div class="meal-info">
+                    <h3>Seared Atlantic Salmon</h3>
+                    <p>Pan-seared salmon fillet over a bed of asparagus and wild rice with a garlic butter glaze.</p>
+                    <span class="price">#32.00</span>
+                </div>
+            </div>
+
+            <div class="meal-card">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&q=80&w=800" alt="Dessert" class="meal-image">
+                <div class="meal-info">
+                    <h3>Double Chocolate Lava</h3>
+                    <p>Warm decadent chocolate cake with a molten center, served with Madagascan vanilla bean ice cream.</p>
+                    <span class="price">#12.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Thanice food brand. All Rights Reserved.</p>
+        <p>123 Culinary Ave, Gourmet City | Open Daily 10 AM - 11 PM</p>
+    </footer>
+
+</body>
+</html>

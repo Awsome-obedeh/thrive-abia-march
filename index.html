@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bello's Kitchen — Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --bg:#fff7f0;
+            --accent:#d64933;
+            --muted:#6b6b6b;
+            --card:#ffffff;
+            --shadow: 0 6px 18px rgba(20,20,20,0.08);
+            --max-width:1100px;
+        }
+        *{box-sizing:border-box}
+        body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial; margin:0; color:#111; background:linear-gradient(180deg,#fff 0%, #fff7f0 100%);}
+        a{color:inherit}
+        header{background:#111; color:#fff}
+        .container{max-width:var(--max-width); margin:0 auto; padding:24px}
+
+        /* Hero */
+        .hero{position:relative; overflow:hidden; border-bottom-left-radius:16px; border-bottom-right-radius:16px}
+        .hero .bg{width:100%; height:54vh; min-height:320px; background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=2000&auto=format&fit=crop&ixlib=rb-4.0.3&s=6d3d2fbdc0f07a6e6c5f2e74d3c3f8a4'); background-size:cover; background-position:center; filter:brightness(0.6);}
+        .hero .overlay{position:absolute; inset:0; display:flex; align-items:center}
+        .hero h1{font-size:clamp(28px,4vw,44px); margin:0; color:#fff}
+        .hero p{color:#ffece6; margin:8px 0 0}
+
+        .topbar{display:flex; align-items:center; justify-content:space-between}
+        .brand{display:flex; gap:12px; align-items:center}
+        .logo{width:56px; height:56px; border-radius:8px; background:linear-gradient(135deg,var(--accent),#ff8a65); display:flex; align-items:center; justify-content:center; font-weight:700; color:white}
+        nav a{color:rgba(255,255,255,0.95); margin-left:18px; text-decoration:none; font-weight:600}
+
+        /* Meals grid */
+        .section{padding:48px 24px}
+        .section h2{margin:0 0 12px; font-size:22px}
+        .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px}
+        .card{background:var(--card); border-radius:12px; box-shadow:var(--shadow); overflow:hidden; display:flex; flex-direction:column}
+        .card img{width:100%; height:160px; object-fit:cover; display:block}
+        .card .body{padding:14px}
+        .card h3{margin:0 0 6px; font-size:18px}
+        .card p{margin:0; color:var(--muted); font-size:14px}
+        .cta{margin-top:12px; display:inline-block; background:var(--accent); color:#fff; padding:10px 14px; border-radius:8px; text-decoration:none; font-weight:600}
+
+        footer{padding:28px 24px; background:#faf5f3; color:var(--muted)}
+
+        /* Responsive tweaks */
+        @media (min-width:900px){
+            .hero .bg{height:60vh}
+            .hero .overlay .container{display:flex; align-items:center; justify-content:space-between}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container topbar">
+            <div class="brand">
+                <div class="logo">BK</div>
+                <div>
+                    <div style="font-weight:700">Bello's Kitchen</div>
+                    <div style="font-size:12px;color:rgba(255,255,255,0.8)">Homestyle meals — fresh every day</div>
+                </div>
+            </div>
+            <nav>
+                <a href="#meals">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+        <div class="hero">
+            <div class="bg"></div>
+            <div class="overlay">
+                <div class="container">
+                    <div style="max-width:640px">
+                        <h1>Fresh, flavorful meals — all day</h1>
+                        <p>Breakfast, lunch, dinner and sweet treats made from locally sourced ingredients.</p>
+                        <a class="cta" href="#meals">See Our Menu</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="meals" class="section container">
+            <h2>What we serve</h2>
+            <p style="margin:8px 0 20px;color:var(--muted)">Handpicked favorites for any time of day.</p>
+
+            <div class="grid">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?q=80&w=1600&auto=format&fit=crop&s=6f3f3d3c4e7f0b2c" alt="Breakfast: Eggs and toast">
+                    <div class="body">
+                        <h3>Breakfast</h3>
+                        <p>Hearty morning plates — from omelettes to pancakes.</p>
+                        <a class="cta" href="#">Order Breakfast</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1546069901-eacef0df6022?q=80&w=1600&auto=format&fit=crop&s=4b6f2f3a6d1a9c1d" alt="Lunch: Salad and sandwich">
+                    <div class="body">
+                        <h3>Lunch</h3>
+                        <p>Fresh bowls and sandwiches for a midday boost.</p>
+                        <a class="cta" href="#">Order Lunch</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1604908177522-9f5b7b3a6a5a?q=80&w=1600&auto=format&fit=crop&s=1a2b3c4d5e6f7g8h" alt="Dinner: Steak and sides">
+                    <div class="body">
+                        <h3>Dinner</h3>
+                        <p>Comforting evening dishes — perfect for family nights.</p>
+                        <a class="cta" href="#">Order Dinner</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1542834369-f10ebf06d3cb?q=80&w=1600&auto=format&fit=crop&s=8b7c6d5e4f3a2b1c" alt="Dessert: Cake slice">
+                    <div class="body">
+                        <h3>Desserts</h3>
+                        <p>House-made pastries and decadent desserts.</p>
+                        <a class="cta" href="#">See Desserts</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1600&auto=format&fit=crop&s=2c3d4e5f6a7b8c9d" alt="Drinks: Coffee and juice">
+                    <div class="body">
+                        <h3>Drinks</h3>
+                        <p>Cold-pressed juices, specialty coffee and refreshing teas.</p>
+                        <a class="cta" href="#">Drinks Menu</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Bello's Kitchen</h2>
+                <p style="color:var(--muted); max-width:800px">Founded with a love for simple, flavorful food. We focus on seasonal produce, warm hospitality, and consistent quality. Stop by for a quick bite or order for delivery.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="section container">
+            <h2>Contact & Location</h2>
+            <p style="color:var(--muted)">Open daily 7am–10pm • Call (555) 123-4567 • 123 Food Street</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
+            <div>© <strong>Bello's Kitchen</strong> • All rights reserved</div>
+            <div style="color:var(--muted); font-size:13px">Made with care — real ingredients, real taste.</div>
+        </div>
+    </footer>
+</body>
+</html>
